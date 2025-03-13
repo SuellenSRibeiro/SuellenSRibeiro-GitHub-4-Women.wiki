@@ -1,4 +1,3 @@
-# Bem-vindo à Wiki do [Nome do Projeto]! 🚀
 
 Esta é a página inicial da Wiki do projeto. Aqui você encontrará informações importantes sobre como configurar, usar e contribuir para o projeto.
 
